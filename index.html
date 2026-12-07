@@ -211,7 +211,19 @@ dialog[open]{animation:dlg .45s cubic-bezier(.2,.9,.2,1.1)}
 .stk.cut .arch{fill:var(--red);stroke:var(--card);stroke-width:18}
 .stk .hey{position:absolute;right:-6%;top:22%;font:400 clamp(30px,3.6vw,46px)/1 var(--tag);color:var(--ink);transform:rotate(10deg);animation:hey 2.4s ease-in-out infinite}
 @keyframes hey{50%{transform:rotate(16deg) scale(1.08)}}
-</style>
+.fan{position:relative;width:min(calc(100% - 70px),380px);margin-left:clamp(40px,7vw,80px);outline:none}
+.pola:has(.fan) .tag{left:clamp(10px,2.5vw,36px)}
+.fan .frame{width:100%}
+.fan .frame.b,.fan .frame.c{position:absolute;inset:0}
+.pola .fan .frame.a{transform:rotate(-3deg);z-index:2}
+.pola .fan .frame.b{transform:rotate(8deg) translate(9%,-3%)}
+.pola .fan .frame.c{transform:rotate(-15deg) translate(-9%,2%)}
+.pola:hover .fan .frame.a,.fan:focus .frame.a{transform:rotate(-1deg) translateY(-8px)}
+.pola:hover .fan .frame.b,.fan:focus .frame.b{transform:rotate(15deg) translate(24%,-6%)}
+.pola:hover .fan .frame.c,.fan:focus .frame.c{transform:rotate(-22deg) translate(-22%,4%)}
+.fan img{transform:none!important;object-position:center!important}
+.fan img.logo{object-fit:contain;padding:12%;background:#fff}
+#about{overflow-x:clip}@media(max-width:600px){.fan{width:72%;margin:0 auto 0 14%}.pola:has(.fan){padding-bottom:74px}.pola .fan .frame.c{transform:rotate(-9deg) translate(-5%,2%)}.pola .fan .frame.b{transform:rotate(7deg) translate(7%,-3%)}}</style>
 </head>
 <body>
 <div class="prog" id="prog" aria-hidden="true"></div>
@@ -244,7 +256,11 @@ dialog[open]{animation:dlg .45s cubic-bezier(.2,.9,.2,1.1)}
 
 <section class="page" id="about"><div class="wrap about">
   <div class="pola">
-    <div class="frame"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="work/saira-tariq.jpg" alt="" loading="lazy"></div><small>hi!</small></div>
+    <div class="fan" tabindex="0" aria-label="Some of my work">
+<div class="frame c"><div class="ph"><img src="work/logo-urban-gyro-grill.png" alt="" class="logo"></div></div>
+<div class="frame b"><div class="ph"><img src="work/brand-tasty-trails.webp" alt=""></div></div>
+<div class="frame a"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="work/urban-gyro-thanksgiving.jpg" alt=""></div><small>hi!</small></div>
+</div>
     <h2 class="tag rv">About me</h2>
   </div>
   <div class="hello up">
