@@ -192,7 +192,7 @@ dialog[open]{animation:dlg .45s cubic-bezier(.2,.9,.2,1.1)}
 .dn{display:flex;justify-content:space-between;gap:12px;padding:0 clamp(20px,4vw,40px) clamp(20px,4vw,40px)}
 
 @media(max-width:820px){
-  .stage{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;margin-top:28px}
+  .stage{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;margin-top:calc(clamp(76px,19.5vw,300px)*-.35)}
   .stage .stk{order:-1}.intro{justify-items:center;padding:0}.intro p{max-width:34ch}.who{justify-items:center;text-align:center}
   .about,.toc,.cv,.db{grid-template-columns:minmax(0,1fr)}
   .pola{max-width:380px;margin-inline:auto;width:100%}
@@ -203,6 +203,11 @@ dialog[open]{animation:dlg .45s cubic-bezier(.2,.9,.2,1.1)}
   .tag{line-height:1.02}.chap .tag,.back .tag,.toc .big,.cv .tag{transform:none}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.who path{stroke-dashoffset:0}}
+.stk.cut{width:clamp(250px,36vw,500px);transform:rotate(-2deg)}
+.stk.cut svg{display:block;width:100%;height:auto;overflow:visible}
+.stk.cut .arch{fill:var(--red);stroke:var(--card);stroke-width:18}
+.stk .hey{position:absolute;right:-6%;top:22%;font:400 clamp(30px,3.6vw,46px)/1 var(--tag);color:var(--ink);transform:rotate(10deg);animation:hey 2.4s ease-in-out infinite}
+@keyframes hey{50%{transform:rotate(16deg) scale(1.08)}}
 </style>
 </head>
 <body>
@@ -222,7 +227,12 @@ dialog[open]{animation:dlg .45s cubic-bezier(.2,.9,.2,1.1)}
       <p>Social posts, brand identities and print that make people stop scrolling and walk in the door.</p>
       <a class="pill" href="#work">See my work ↓</a>
     </div>
-    <div class="stk"><span class="tape" aria-hidden="true"></span><div class="ph"><img src="work/saira-tariq.jpg" alt="Portrait of Saira Tariq"></div></div>
+    <div class="stk cut"><svg viewBox="180 200 1000 1054" role="img" aria-label="Saira Tariq">
+<defs><clipPath id="me"><path d="M255 1254 L268 1090 C275 960 300 885 350 860 C410 835 455 818 482 792 C470 700 464 600 476 500 C490 400 522 328 582 290 C632 262 700 255 760 270 C820 287 858 332 868 402 C882 482 880 582 872 682 C896 758 930 800 965 828 C1012 850 1048 868 1066 902 C1088 980 1098 1100 1104 1254 Z"/></clipPath></defs>
+<path class="arch" d="M230 1254 V840 A450 330 0 0 1 1130 840 V1254 Z"/>
+<path d="M255 1254 L268 1090 C275 960 300 885 350 860 C410 835 455 818 482 792 C470 700 464 600 476 500 C490 400 522 328 582 290 C632 262 700 255 760 270 C820 287 858 332 868 402 C882 482 880 582 872 682 C896 758 930 800 965 828 C1012 850 1048 868 1066 902 C1088 980 1098 1100 1104 1254 Z" fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round" filter="drop-shadow(0 18px 24px rgba(0,0,0,.35))"/>
+<image href="work/saira-tariq.jpg" x="0" y="0" width="1254" height="1254" clip-path="url(#me)"/>
+</svg><span class="hey">hey!</span></div>
     <div class="who"><p class="lbl" id="coverName">Saira Tariq</p><svg viewBox="0 0 170 22" aria-hidden="true"><path d="M2 14 C30 4, 60 20, 90 10 S140 6, 168 12"/></svg><p class="lbl" style="color:var(--mute)">Graphic designer</p></div>
   </div>
 </div></header>

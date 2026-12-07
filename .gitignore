@@ -2,3 +2,5 @@
 cv/
 index-overprint-version.html
 
+preview-*.html
+make-previews.ps1
